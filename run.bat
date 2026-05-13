@@ -1,0 +1,9 @@
+@echo off
+echo Setting up FundGrid...
+copy "C:\Users\91935\Downloads\fundgrid.jsx" "C:\Users\91935\OneDrive\Desktop\New folder (2)\src\FundGrid.jsx"
+cd /d "C:\Users\91935\OneDrive\Desktop\New folder (2)"
+echo Installing dependencies...
+call npm install
+echo Starting FundGrid...
+call npm run dev
+pause
